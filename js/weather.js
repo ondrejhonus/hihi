@@ -26,7 +26,7 @@ xhr.onreadystatechange = async function () {
     round_temp = Math.round(temperature, 0);
 
     document.getElementById('location').innerText = city + ', ' + country;
-    document.getElementById('gif-img').src = `media/gif/${round_temp}C.gif`
+    document.getElementById('gif-img').src = `media/gif/${1}C.gif`
 
     // }
 };
