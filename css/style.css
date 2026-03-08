@@ -1,0 +1,35 @@
+body, html {
+    margin: auto;
+    padding: 0;
+    text-align: center;
+    background-color: rgb(196, 165, 224);
+}
+
+.navbar {
+    background-color: rgb(174, 136, 207) ;
+}
+
+.gifs {
+    width: 70vh;
+    margin: auto;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.gifs>img {
+    width: 100%;
+}
+
+p.city {
+    font-weight: bold;
+    padding: 1em;
+}
+
+.footer {
+    background-color: rgb(174, 136, 207) ;
+    padding: 1em 0 1px 0;
+    margin: 0;
+    position: fixed;
+    bottom: 0;
+    width: 100%;
+}
