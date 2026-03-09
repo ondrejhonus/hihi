@@ -23,10 +23,10 @@ xhr.onreadystatechange = async function () {
     const weatherData = await weatherResponse.json();
 
     const temperature = weatherData.current_weather.temperature;
-    round_temp = Math.round(temperature, 0);
+    const round_temp = Math.round(temperature, 0);
 
     document.getElementById('location').innerText = city + ', ' + country;
-    document.getElementById('gif-img').src = `media/gif/${1}C.gif`
+    document.getElementById('gif-img').src = `media/gif/${round_temp}C.gif`
 
     // }
 };
